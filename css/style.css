@@ -1,0 +1,137 @@
+*{
+    padding: 0;
+    margin: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 1320px;
+    margin: 0 auto;
+}
+body{
+    background: var(--base-background);
+}
+
+:root{
+    --base-background:#FAF3E1;
+    --base-headColor:#FA8112;
+    --base-textColor:#181818;
+    --base-ncolor:#fff;
+    --base-btnBg:#FA8112;
+  
+}
+
+.darkMode{
+    --base-background:#0C2C55;
+    --base-headColor:#249E94;
+    --base-ncolor:#fff;
+    --base-textColor:#ddd;
+    --base-btnBg:#249E94;
+}
+
+
+.themeSwitch{
+    background:var(--base-btnBg);
+    border: none;
+    padding: 15px;
+    border-radius: 30px;
+    position: fixed;
+    top: 30px;
+    right: 30px;
+    
+
+}
+.themeSwitch a{
+    font-size: 16px;
+    color: var(--base-ncolor);
+    font-weight: 500;
+    text-decoration: none;
+    
+}
+
+.themeSwitch a:last-child{
+    display: none;
+}
+.darkMode .themeSwitch a:first-child{
+    display: none;
+}
+.darkMode .themeSwitch a:last-child{
+    display: block;
+}
+
+
+
+
+
+/* Input all voice Button part start  */
+.allVoice{
+ text-align: center;
+ align-content: center;
+ padding: 80px 0;
+
+}
+.Headline{
+    font-size: 40px;
+    color: var(--base-headColor);
+    font-weight: 700;
+    padding-bottom: 20px;
+}
+.inputBox{
+    width: 350px;
+    padding: 10px;
+    color: var(--base-textColor);
+    font-size: 12px;
+    font-weight: 300;
+}
+
+.Btn{
+    font-size: 14px;
+    color: var(--base-background);
+    background: var(--base-btnBg);
+    font-weight: 400;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 20px;
+}
+
+
+/* Input all voice Button part start  */
+
+.box2 {
+    text-align: center;
+    align-content: center;
+    padding: 80px 0;
+}
+
+/* Number Up Down part start  */
+.box3{
+    text-align: center;
+    align-content: center;
+}
+
+.number{
+    width: 200px;
+    height: 100px;
+    background: var(--base-btnBg);
+    color: var(--base-ncolor);
+    border-radius: 20px;
+    border: none;
+    font-size: 30px;
+    font-weight: 700;
+    text-align: center;
+    align-content: center;
+    margin: 0 auto;
+
+}
+
+
+.btnBox{
+    padding: 30px 0;
+}
+
+/* Number Up Down part start  */
+
+
+/* Dark Mode and light Mode part start  */
+
